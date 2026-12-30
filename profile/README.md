@@ -10,3 +10,11 @@
 | [**Friend Cannon**](https://github.com/henu-toys/friend-cannon) | 대포의 각도와 힘을 맞춰 캐릭터를 날리고, 부스터와 트램펄린으로 더 멀리 가는 경로를 찾는 3D 물리 게임입니다. | 브라우저 · [실행과 조작법](https://github.com/henu-toys/friend-cannon#readme) |
 | [**FriendSmash · 친구 때리기**](https://github.com/henu-toys/friend-game) | 샌드백을 두드려 KO를 노리거나, 필살기 타이밍과 회피를 연습하는 짧은 미니게임을 즐길 수 있습니다. | 브라우저 · [실행과 게임 모드](https://github.com/henu-toys/friend-game#readme) |
 
+## 비공개 프로젝트
+
+| 프로젝트 | 소개 |
+| --- | --- |
+| **Friend Idle RPG** | 캐릭터를 모아 파티를 꾸리고 지역을 탐험하는 Windows 방치형 RPG입니다. |
+| **AI 알람** | 알람마다 이미지와 소리를 설정하는 모바일 앱 프로토타입입니다. |
+
+두 프로젝트의 레포는 비공개입니다.
